@@ -11,6 +11,29 @@
 source /opt/ros/jazzy/setup.bash
 ```
 
+## 练习 1：让小乌龟画圆（turtle_circle）
+
+终端 A 启动仿真器：
+
+```bash
+ros2 run turtlesim turtlesim_node
+```
+
+终端 B 启动自己写的发布节点：
+
+```bash
+cd ~/ros2_learning
+colcon build --packages-select turtle_circle
+source install/setup.bash
+ros2 run turtle_circle turtle_circle
+```
+
+终端 C 偷看速度指令：
+
+```bash
+ros2 topic echo /turtle1/cmd_vel
+```
+
 ## 常用验证
 
 ```bash
